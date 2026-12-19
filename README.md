@@ -1,11 +1,33 @@
-<h1>嗨，我是闻霁</h1>
+<h1 align="center">👋 Welcome to My Space</h1>
 
-<p>这里放着我写过的代码，也放一些留给自己的笔记。笔记不求全，主要记那些下次再遇到、我八成还得查一遍的东西。</p>
+<p align="center"><strong><em>Stay curious. Embrace the unknown. Keep exploring.</em></strong></p>
 
-<h2>写代码</h2>
+<br />
 
-<p>我写过一些 Java。碰到没看懂的代码，我会单独写个小例子，每次只改一处，看结果是从哪一步开始不一样的。</p>
+<p>
+  热爱技术，享受探索与创造的过程。<br />
+  对未知始终保持好奇，乐于接触新鲜事物，探索不同领域的可能性。<br />
+  喜欢研究技术背后的原理，也喜欢将想法变成现实。
+</p>
 
-<h2>试新工具</h2>
+<h2>✨ Interests</h2>
 
-<p>我也爱试 AI 工具。我不太在意它能不能复现演示，更想知道它能不能帮我少做一件麻烦事。要是改提示词比自己做还费劲，下次我就自己来。</p>
+<p>
+  <code>💻 Technology &amp; Programming</code>
+  <code>🤖 Artificial Intelligence</code>
+  <code>🔍 Exploring New Technologies</code><br />
+  <code>🚀 Innovation &amp; Creativity</code>
+  <code>🌍 Discovering New Things</code>
+</p>
+
+<details open="open">
+  <summary><strong>💡 My Philosophy</strong></summary>
+  <pre><code>Stay curious.
+Keep learning.
+Dare to explore.
+Never stop creating.</code></pre>
+</details>
+
+<hr />
+
+<p align="center"><strong>The world is vast, and there is always something new to discover.</strong></p>
