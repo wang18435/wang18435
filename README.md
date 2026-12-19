@@ -1,16 +1,60 @@
-## Hi there 👋
+ <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Stay%20Curious&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Keep%20Exploring%20%7C%20Never%20Stop%20Learning&descSize=15&descAlignY=60" width="100%" />
+</p>
 
-<!--
-**wang18435/wang18435** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">👋 Welcome to My Space</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  <em>Passionate about technology, driven by curiosity.</em>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  I love exploring the world of technology, discovering new ideas,<br/>
+  and turning curiosity into creativity.
+</p>
+
+---
+
+### 🚀 What I'm Interested In
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>💻</h3>
+      <b>Technology</b>
+      <br/>
+      <sub>Exploring the possibilities of technology</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🤖</h3>
+      <b>Artificial Intelligence</b>
+      <br/>
+      <sub>Discovering the future of AI</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🌍</h3>
+      <b>New Experiences</b>
+      <br/>
+      <sub>Exploring different fields and ideas</sub>
+    </td>
+  </tr>
+</table>
+
+### ✨ My Philosophy
+
+<p align="center">
+  <i>
+    "Stay curious. Embrace the unknown.<br/>
+    Learn something new. Create something meaningful."
+  </i>
+</p>
+
+---
+
+<p align="center">
+  <b>Curiosity leads to discovery. Exploration leads to growth.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+</p>
