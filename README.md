@@ -1,11 +1,21 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Stay%20Curious&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Keep%20Exploring%20%7C%20Never%20Stop%20Learning&descSize=15&descAlignY=60" width="100%" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Stay Curious — Keep Exploring, Never Stop Learning" />
 </p>
 
-<h2 align="center">👋 Welcome to My Space</h2>
+<h3 align="center">Welcome to my space</h3>
 
 <p align="center">
-  <em>Passionate about technology, driven by curiosity.</em>
+  <samp>Technology &nbsp;·&nbsp; Artificial Intelligence &nbsp;·&nbsp; New Experiences</samp>
+</p>
+
+<p align="center">
+  <a href="https://github.com/wang18435"><img src="https://img.shields.io/badge/GitHub-wang18435-1d1d1f?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=wang18435&style=flat-square&color=0071e3&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/wang18435?style=flat-square&color=0071e3&labelColor=1d1d1f&label=FOLLOWERS" alt="Followers" />
+</p>
+
+<p align="center">
+  <sub>Passionate about technology, driven by curiosity.</sub>
 </p>
 
 <p align="center">
@@ -15,32 +25,28 @@
 
 ---
 
-### 🚀 What I'm Interested In
+<h3 align="center">What I'm Interested In</h3>
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <h3>💻</h3>
-      <b>Technology</b>
-      <br/>
-      <sub>Exploring the possibilities of technology</sub>
+      <h4>Technology</h4>
+      <sub>Exploring the possibilities<br/>of technology</sub>
     </td>
     <td align="center" width="33%">
-      <h3>🤖</h3>
-      <b>Artificial Intelligence</b>
-      <br/>
-      <sub>Discovering the future of AI</sub>
+      <h4>Artificial Intelligence</h4>
+      <sub>Discovering the future<br/>of AI</sub>
     </td>
     <td align="center" width="33%">
-      <h3>🌍</h3>
-      <b>New Experiences</b>
-      <br/>
-      <sub>Exploring different fields and ideas</sub>
+      <h4>New Experiences</h4>
+      <sub>Exploring different<br/>fields and ideas</sub>
     </td>
   </tr>
 </table>
 
-### ✨ My Philosophy
+---
+
+<h3 align="center">My Philosophy</h3>
 
 <p align="center">
   <i>
@@ -49,12 +55,8 @@
   </i>
 </p>
 
----
+<br/>
 
 <p align="center">
-  <b>Curiosity leads to discovery. Exploration leads to growth.</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+  <img src="assets/footer.svg" width="100%" alt="Curiosity leads to discovery. Exploration leads to growth." />
 </p>
