@@ -1,108 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Stay Curious — Keep Exploring, Never Stop Learning">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="title">
+  <title id="title">wang18435 — Java / Spring Security / OAuth 2.0</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#000000"/>
-      <stop offset="0.55" stop-color="#03060b"/>
-      <stop offset="1" stop-color="#050c18"/>
-    </linearGradient>
-
-    <radialGradient id="blobA" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#0071e3" stop-opacity="0.55"/>
-      <stop offset="0.55" stop-color="#0071e3" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#0071e3" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="blobB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#4fb0ff" stop-opacity="0.42"/>
-      <stop offset="0.6" stop-color="#4fb0ff" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#4fb0ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="blobC" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#00d4ff" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#00d4ff" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="420" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.5" stop-color="#9fd0ff"/>
-      <stop offset="1" stop-color="#ffffff"/>
-      <animate attributeName="gradientTransform" values="translate(-460 0);translate(1120 0)" dur="7s" repeatCount="indefinite"/>
-    </linearGradient>
-
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0071e3" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#8fd2ff" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0071e3" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-
-    <filter id="neon" x="-30%" y="-80%" width="160%" height="260%">
-      <feGaussianBlur stdDeviation="16"/>
-    </filter>
-
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.13"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="1.3"/>
     </pattern>
-
-    <style>
-      .blob{transform-box:fill-box;transform-origin:center}
-      .b1{animation:b1 17s ease-in-out infinite}
-      .b2{animation:b2 21s ease-in-out infinite}
-      .b3{animation:b3 25s ease-in-out infinite}
-      @keyframes b1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(96px,-26px) scale(1.16)}}
-      @keyframes b2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-110px,18px) scale(1.22)}}
-      @keyframes b3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(70px,22px) scale(1.3)}}
-
-      .grid{animation:drift 26s linear infinite}
-      @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-28px,-28px)}}
-
-      .sweepA{transform-box:fill-box;transform-origin:center;animation:sweepA 9s ease-in-out infinite}
-      @keyframes sweepA{0%{transform:translate(-700px,0) rotate(18deg);opacity:0}35%{opacity:1}100%{transform:translate(760px,0) rotate(18deg);opacity:0}}
-
-      .up{animation:up 1.3s cubic-bezier(.22,.61,.36,1) both}
-      @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-
-      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 5.5s ease-in-out infinite}
-      @keyframes pulse{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.12);opacity:.95}}
-
-      .grow{animation:grow 1.1s .9s cubic-bezier(.22,.61,.36,1) both}
-      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-
-      .p{animation:float 11s linear infinite}
-      @keyframes float{0%{transform:translateY(30px);opacity:0}15%{opacity:.9}75%{opacity:.45}100%{transform:translateY(-150px);opacity:0}}
-    </style>
+    <clipPath id="panel">
+      <rect x="724" y="24" width="452" height="296"/>
+    </clipPath>
   </defs>
 
-  <rect width="1280" height="320" fill="url(#bg)"/>
-  <rect class="grid" x="-40" y="-40" width="1360" height="400" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="342" fill="#f5f2e8" stroke="#161a25" stroke-width="2"/>
+  <path d="M48 91H686M48 257H686" stroke="#161a25" stroke-width="2"/>
+  <rect x="48" y="48" width="16" height="16" fill="#253be1"/>
 
-  <g class="blob b1"><ellipse cx="330" cy="300" rx="360" ry="180" fill="url(#blobA)"/></g>
-  <g class="blob b2"><ellipse cx="1010" cy="278" rx="330" ry="170" fill="url(#blobB)"/></g>
-  <g class="blob b3"><ellipse cx="660" cy="330" rx="420" ry="150" fill="url(#blobC)"/></g>
+  <g fill="#161a25" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+    <text x="78" y="63" font-size="20" font-weight="700" letter-spacing="2">/ REPOSITORY INDEX</text>
+    <text x="48" y="205" font-size="104" font-weight="700" letter-spacing="-5">wang18435</text>
+    <text x="48" y="298" font-size="25" font-weight="700">Java / Spring Security / OAuth 2.0</text>
+  </g>
 
-  <g class="sweepA" opacity="0.85"><rect x="-130" y="-200" width="260" height="720" fill="url(#sweep)"/></g>
-
-  <circle class="p" cx="250" cy="250" r="1.8" fill="#9fd0ff" opacity="0"/>
-  <circle class="p" cx="470" cy="230" r="1.2" fill="#ffffff" opacity="0" style="animation-delay:-3s"/>
-  <circle class="p" cx="820" cy="240" r="1.6" fill="#5fc0ff" opacity="0" style="animation-delay:-6s"/>
-  <circle class="p" cx="1040" cy="210" r="1.1" fill="#ffffff" opacity="0" style="animation-delay:-8.5s"/>
-  <circle class="p" cx="640" cy="200" r="1.3" fill="#9fd0ff" opacity="0" style="animation-delay:-4.5s"/>
-
-  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
-    <ellipse class="pulse" cx="640" cy="132" rx="300" ry="70" fill="url(#blobB)" opacity="0.5"/>
-
-    <text x="640" y="150" fill="#2f9bff" opacity="0.55" filter="url(#neon)" font-size="76" font-weight="700" letter-spacing="-3">Stay Curious</text>
-    <text x="640" y="150" fill="#ffffff" font-size="76" font-weight="700" letter-spacing="-3">Stay Curious</text>
-    <text x="640" y="150" fill="url(#shine)" font-size="76" font-weight="700" letter-spacing="-3" opacity="0.95">Stay Curious</text>
-
-    <text class="up" style="animation-delay:.25s" x="640" y="192" fill="#9aa4b2" font-size="14" font-weight="600" letter-spacing="3.6">KEEP EXPLORING · NEVER STOP LEARNING</text>
-
-    <rect class="grow" x="530" y="215" width="220" height="3" rx="1.5" fill="url(#rule)" style="transform-origin:640px 216px"/>
-
-    <text class="up" style="animation-delay:.5s" x="640" y="254" fill="#6e7681" font-size="12" font-weight="600" letter-spacing="1.6">wang18435</text>
+  <g clip-path="url(#panel)">
+    <rect x="724" y="24" width="452" height="296" fill="#253be1"/>
+    <rect x="724" y="24" width="452" height="296" fill="url(#grid)"/>
+    <path d="M741 260L969 32H1049L821 260ZM862 320L1090 92H1170L942 320Z" fill="#10228d"/>
+    <path d="M866 109L804 172l62 62m162-125 62 63-62 62" fill="none" stroke="#f5f2e8" stroke-width="21"/>
+    <path d="M953 99h41l-55 146h-41Z" fill="#f8ed52"/>
+    <g fill="none" stroke="#f5f2e8" stroke-width="2.5">
+      <path d="M759 52v12m-6-6h12m376-6v12m-6-6h12M759 280v12m-6-6h12m376-6v12m-6-6h12"/>
+      <path d="M1096 286h32M772 58h32"/>
+    </g>
   </g>
 </svg>
