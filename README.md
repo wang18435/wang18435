@@ -1,17 +1,11 @@
-<h1><img src="assets/hero.svg" width="100%" alt="wang18435 — Java / Spring Security / OAuth 2.0" /></h1>
+<img src="assets/hero.svg" width="100%" alt="" />
 
-## 登录与权限
+# 嗨，我是 wang18435
 
-- **[Spring Security 示例](https://github.com/wang18435/java)**<br>
-  看自定义登录、数据库用户校验，以及前后端分离时怎样返回认证结果。<br>
-  [安全配置](https://github.com/wang18435/java/blob/master/src/main/java/com/example/securitydemo/config/WebSecurityConfig.java) · [建表 SQL](https://github.com/wang18435/java/blob/master/database/security-demo.sql) · [配套笔记](https://github.com/wang18435/java/tree/master/note)
-- **[OAuth 2.0 登录示例](https://github.com/wang18435/Oauth2)**<br>
-  一个带控制器和页面模板的小例子，可以对照笔记看登录流程。<br>
-  [示例源码](https://github.com/wang18435/Oauth2/tree/master/src/main) · [配套笔记](https://github.com/wang18435/Oauth2/tree/master/note)
+碰到有意思的东西，我一般会先问一句「它为什么这么做？」看文档还没想明白，就写个小例子跑一遍。这里有些代码就是这么来的，顺手写下的笔记也留在这儿，方便下次翻。
 
-## 随手查
+这里的代码大多是 Java，我也爱折腾 AI 工具。比起看演示，我更愿意拿手头的一件小事试试：它是真省事，还是给我多添了一道工序？
 
-- Java 后端：[JDBC](https://github.com/wang18435/Collection/blob/master/JDBCNote.txt) · [Spring](https://github.com/wang18435/Collection/blob/master/SpringNote.txt) · [MyBatis](https://github.com/wang18435/Collection/blob/master/mybatis.txt)
-- 开发工具：[Git](https://github.com/wang18435/Collection/blob/master/gitCollection.txt) · [Maven](https://github.com/wang18435/Collection/blob/master/MavenNote.txt)
+代码之外，碰到没接触过的东西，我也愿意上手。就是想看看好不好玩。
 
-[全部公开仓库 →](https://github.com/wang18435?tab=repositories)
+<img src="assets/footer.svg" width="100%" alt="" />
